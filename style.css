@@ -1,0 +1,53 @@
+/*estilo geral da pagina*/
+body{   
+    background-color:rgb (44, 288, 40);/*cor do fundo da pagina*/
+    font-family: Arial, Helvetica, sans-serif;/*fonte de texto*/
+    color: rgb(118, 0, 214);/*espaço interno da pagina*/
+    padding: 20px;/*espaço interno da pagina*/
+}
+
+
+/*titulo principal*/
+h1{
+   color: blueviolet;/*cor roxa*/
+   font-size: 05em;/*tamanho do texto*/
+   margin-bottom: 30px;/*espaço do titulo*/
+}
+
+/*subtitulo*/
+h2{color: brown;
+    margin-top: 45px;
+    margin-bottom: 20px;
+
+
+
+
+}
+
+p{
+
+    font-size: 1.1em;
+    line-height: 1.6;/*espaço entre linhas*/
+    margin-bottom: 20px;
+}
+/*lista ordenada*/
+ul{background-color: aquamarine;
+    padding: 15px;
+    border-radius: dise;
+
+}
+/*item de lista*/
+li{margin-bottom: 8px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
